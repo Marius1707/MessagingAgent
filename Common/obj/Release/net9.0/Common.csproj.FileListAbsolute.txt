@@ -1,0 +1,11 @@
+D:\Projects-PAD\MessagingAgent\Common\bin\Release\net9.0\Common.deps.json
+D:\Projects-PAD\MessagingAgent\Common\bin\Release\net9.0\Common.dll
+D:\Projects-PAD\MessagingAgent\Common\bin\Release\net9.0\Common.pdb
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.GeneratedMSBuildEditorConfig.editorconfig
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.AssemblyInfoInputs.cache
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.AssemblyInfo.cs
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.csproj.CoreCompileInputs.cache
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.dll
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\refint\Common.dll
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\Common.pdb
+D:\Projects-PAD\MessagingAgent\Common\obj\Release\net9.0\ref\Common.dll
